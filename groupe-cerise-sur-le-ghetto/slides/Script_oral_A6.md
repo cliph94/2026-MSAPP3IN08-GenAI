@@ -1,16 +1,16 @@
 # A6 G15 : soutenance à deux voix
 
-**Durée cible : 4 min 50**, vote compris. Cliphton présente les slides 1 à 4 ; Gaëtan prend le relais pour les slides 5 à 8. La slide 9 sert uniquement aux questions. Ce déroulé suit le diaporama mis à jour dans l’Espace, pas le PDF V2 d’archive.
+**Durée cible : 4 min 50**, vote compris. Cliphton présente les slides 1 à 4 ; Gaëtan prend le relais pour les slides 5 à 8. La slide 9 sert uniquement aux questions. Ce déroulé suit le [PDF V3](A6_Soutenance_v3.pdf) et le diaporama dans l’Espace.
 
 Avant l’oral : ouvrez [la démo du cas 08](Demo_A6.html) dans un navigateur. Aucun réseau ni clé API n’est nécessaire. Si vous n’ouvrez pas la démo, faites voter sur la slide 5 et dévoilez la réponse en passant à la slide 6.
 
-## 1. Peut-on changer le style sans changer le sens ?
+## 1. Peut-on changer le style sans perdre un fait ?
 
 **Cliphton | 0:00–0:25**
 
-**À dire :** « Notre question est simple : peut-on changer la façon de dire quelque chose sans changer ce qu’on dit ? »
+**À dire :** « Peut-on changer le style sans perdre un fait ? »
 
-- Exemple : « dix jours ouvrés » ne doit pas devenir « dix jours ».
+- Exemple à montrer : « dix jours ouvrés ≠ dix jours ».
 - On veut modifier le style sans perdre une information utile.
 
 **Transition :** « Pour le mesurer, on a comparé deux façons de donner la même tâche à l’IA. »
@@ -21,7 +21,7 @@ Avant l’oral : ouvrez [la démo du cas 08](Demo_A6.html) dans un navigateur. A
 
 **À dire :** « On a donné les mêmes messages à la même IA, avec deux façons de lui expliquer le travail. »
 
-- Consigne simple : demande directe. Consigne structurée : cible détaillée et liste des faits à garder.
+- Consigne simple : demande directe. Consigne détaillée (avec liste de faits) : cible détaillée et liste des faits à garder.
 - 40 textes synthétiques × 2 consignes × 4 objectifs = 320 réécritures.
 - 8 textes pour préparer l’expérience, 32 gardés pour comparer les résultats.
 
@@ -92,7 +92,7 @@ Avant l’oral : ouvrez [la démo du cas 08](Demo_A6.html) dans un navigateur. A
 
 **À dire :** « Notre conclusion : une consigne détaillée aide parfois, mais il faut la choisir selon le résultat qu’on cherche. »
 
-- Pour rendre un texte plus lisible, la version détaillée est prometteuse sur nos exemples.
+- Pour rendre un texte plus lisible, la consigne détaillée est prometteuse sur nos exemples.
 - Pour un message sensible, vérifier les nombres, les dates, les conditions et les négations.
 - Le dépôt et les résultats enregistrés permettent de retrouver les exemples ; la démo ne dépend pas du réseau.
 
