@@ -12,6 +12,14 @@ Projet G15, « Cerise sur le ghetto ». **Sujet A6 confirmé par l’enseignant 
 
 **État : prototype et campagne fonctionnels ; validation humaine du juge en attente. Ce n’est pas encore une remise finale de soutenance.**
 
+## Mise à jour pour la soutenance (brouillon)
+
+- [Présentation V2 en PDF](slides/A6_Soutenance_v2.pdf) et [déroulé oral](slides/Script_oral_A6.md).
+- [Mini-démo de vote hors ligne](slides/Demo_A6.html) : télécharger le fichier et l’ouvrir dans un navigateur. Deux cas synthétiques issus de la campagne, réponse du juge révélée après le vote. La présentation reste utilisable seule.
+- [Contre-relecture exploratoire par IA](results/CONTRE_REVUE_IA.md), distincte des annotations humaines. Les taux publiés restent provisoires.
+
+La relecture humaine demandée et la documentation des contributions effectives du binôme restent ouvertes.
+
 ## Groupe et contributions
 
 | Compte public | État de la contribution |
